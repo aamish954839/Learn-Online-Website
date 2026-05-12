@@ -1,0 +1,106 @@
+.navbar {
+    background-color: #004a87;
+}
+
+.navbar-brand,
+.navbar-nav .nav-link {
+    color: #fff;
+}
+
+.navbar-brand:hover,
+.navbar-nav .nav-link:hover {
+    color: #ffcc00;
+}
+
+.container {
+    margin-top: 50px;
+}
+
+.card {
+    margin: 20px 0;
+}
+
+.card-title {
+    font-size: 1.5rem;
+}
+
+.footer {
+    background-color: #f0f0f0;
+    padding: 20px;
+    text-align: center;
+    height: 12px; /* Set the height of the footer itself */
+}
+.footer p {
+    margin: 0;
+    line-height: 0px; /* Match the line-height with the height */
+}
+
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+li {
+    float: left;
+    margin-right: 20px; /* Adjusted margin-right */
+}
+
+li:last-child {
+    margin-right: 0; /* Remove margin-right from the last item */
+}
+
+li a {
+    display: block;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    padding: 10px 15px;
+}
+
+li a:hover {
+    background-color: #111;
+}
+
+.btn-parrot {
+    background-color: #3cb371; /* Parrot green color */
+    color: #fff; /* Text color */
+    border-color: #3cb371; /* Border color */
+}
+
+.btn-parrot:hover {
+    background-color: #32a152; /* Darker shade on hover */
+    border-color: #32a152;
+}
+
+.progress-bar {
+    transition: width 0.6s ease;
+    background-color: #00fa3a; /* Green background color */
+    color: white;
+    text-align: center;
+}
+
+.progress-bar-success {
+    background-color: #00f73a;
+}
+
+
+/* Optional: Center the modal in the viewport */
+.modal-dialog-centered {
+    display: flex;
+    align-items: center;
+    min-height: calc(100% - 1.75rem); /* Adjust if necessary */
+  }
+  
+
+  .progress {
+    height: 25px; /* Adjust height as needed */
+    margin-bottom: 20px;
+}
+
+.progress-bar {
+    line-height: 25px; /* Align text vertically */
+    color: white; /* Text color */
+    text-align: center; /* Center text */
+}
